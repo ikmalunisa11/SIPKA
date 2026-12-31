@@ -1,0 +1,8 @@
+id,username,password,nama,role,nip
+U001,admin,admin123,Administrator SIPKA,admin,198503122010011001
+U002,asesi1,asesi123,"Rina Kartika Sari, S.Hum.",asesi,199004152015032001
+U003,asesi2,asesi123,"Budi Santoso, A.Md.",asesi,199207222018011002
+U004,asesi3,asesi123,"Dewi Lestari Putri, S.I.P.",asesi,199511032020122003
+U005,asesor1,asesor123,"Dr. Ahmad Fauzi, M.Hum.",asesor,197806102003121001
+U006,asesor2,asesor123,"Dra. Siti Rahmawati, M.Si.",asesor,197502181999032002
+U007,asesor3,asesor123,"Hendra Wijaya, S.S., M.A.",asesor,198109252006041003

@@ -1,0 +1,6 @@
+id,kode,nama_kegiatan,deskripsi,nilai_maks
+K01,ARS-01,Pemberkasan Arsip Aktif,"Melakukan pemberkasan arsip aktif berdasarkan klasifikasi arsip, serta menyusun daftar berkas dan daftar isi berkas pada unit pengolah.",20
+K02,ARS-02,Penataan Arsip Inaktif,"Menata arsip inaktif di record center: penataan fisik, pelabelan boks, dan penyusunan Daftar Arsip Inaktif (DAI).",20
+K03,ARS-03,Penyusutan Arsip,"Melaksanakan penyusutan arsip sesuai Jadwal Retensi Arsip (JRA), meliputi pemindahan, pemusnahan, dan penyerahan arsip statis beserta berita acaranya.",25
+K04,ARS-04,Alih Media Arsip,"Melakukan alih media arsip konvensional ke format digital (pemindaian, pemberian metadata, dan autentikasi hasil alih media).",15
+K05,ARS-05,Layanan dan Penyajian Informasi Arsip,"Memberikan layanan peminjaman, penelusuran, serta penyajian informasi arsip kepada pengguna internal maupun publik.",20
